@@ -1,0 +1,5 @@
+minimumReleaseAgeExclude:
+  - hostlocal@3.0.3
+overrides:
+  glob: ~15.0.0
+  minimatch: ~11.0.10
