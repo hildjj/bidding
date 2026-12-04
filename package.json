@@ -20,15 +20,16 @@
     "slug": "^12.0.1"
   },
   "devDependencies": {
-    "@cto.af/eslint-config": "7.0.2",
-    "@eslint/markdown": "^8.0.3",
+    "@cto.af/eslint-config": "7.0.6",
+    "@cto.af/ncurc": "^0.0.3",
+    "@eslint/markdown": "^9.0.0",
     "@pdf-lib/fontkit": "^1.1.1",
-    "eslint": "^10.8.0",
-    "hostlocal": "^2.4.1",
+    "eslint": "^10.15.0",
+    "hostlocal": "^3.0.3",
     "pdf-lib": "^1.17.1",
-    "peggy": "^5.1.0"
+    "peggy": "^5.1.1"
   },
-  "packageManager": "pnpm@11.18.0",
+  "packageManager": "pnpm@12.24.0",
   "engines": {
     "node": ">=20"
   }
