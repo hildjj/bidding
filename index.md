@@ -30,3 +30,5 @@ Last Updated: !{lastUpdate()}
 - [Joe-Meg](ConventionCard-Joe_Meg.pdf)
 
 - [Joe-Sandy](ConventionCard-Joe_Sandy.pdf)
+
+- [Joe-Chris](ConventionCard-Joe_Chris.pdf)
